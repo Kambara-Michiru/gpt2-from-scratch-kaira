@@ -24,9 +24,8 @@ KaiRA（京都大学人工知能研究会）の輪読会で担当した、『ゼ
 ├── docs/
 │   ├── figures/          # 実験で作った図
 │   └── logs/             # 各実験の実行結果（そのままの出力）
-├── slides/               # 発表スライド（Marp）とスピーカーノート
+├── slides/               # 発表スライド（Marp）
 │   ├── slide.md / slide.pdf
-│   ├── speaker_notes.md
 │   └── figs/             # スライド用の図（make_figs.py で生成）
 └── outputs/              # 保存したモデルなど（git 管理外）
 ```
@@ -82,7 +81,7 @@ python experiments/05_param_count.py    # パラメータ数の内訳
 
 ## スライド
 
-[`slides/slide.pdf`](slides/slide.pdf) が発表資料、[`slides/speaker_notes.md`](slides/speaker_notes.md) がスピーカーノートです。`slides/slide.md` は KaiRA の Marp テンプレートで書いていて、次のコマンドで PDF にできます。
+[`slides/slide.pdf`](slides/slide.pdf) が発表資料です。`slides/slide.md` は KaiRA の Marp テンプレートで書いていて、次のコマンドで PDF にできます。
 
 ```bash
 cd slides
@@ -96,7 +95,7 @@ npx @marp-team/marp-cli slide.md --html --allow-local-files --pdf -o slide.pdf
   - LayerNorm, GELU, FFN, Block：`ch02/09_norm_gelu.py`
   - GPT：`ch02/10_gpt2.py`
 - スライドのコード例も同じ公式リポジトリのコードです。
-- それ以外（実験スクリプト、スライドの本文と図、スピーカーノート）は MIT ライセンスで公開します。詳しくは [LICENSE](LICENSE) を参照してください。
+- それ以外（実験スクリプト、スライドの本文と図）は MIT ライセンスで公開します。詳しくは [LICENSE](LICENSE) を参照してください。
 
 ## 参考文献
 
