@@ -3,7 +3,6 @@
 KaiRA（京都大学人工知能研究会）の輪読会で担当した、『ゼロから作るDeep Learning ❻ ―LLM編』（斎藤康毅著、オライリー・ジャパン）2章の **2.9 Transformerブロック** と **2.10 GPT-2** の発表資料と、実際に動かして確かめた実験コードです。
 
 - 発表：KaiRA 輪読会 2026/12/17
-- 担当：神原 みちる（京都大学 総合人間学部 4回）
 - 書籍の公式リポジトリ：[oreilly-japan/deep-learning-from-scratch-6](https://github.com/oreilly-japan/deep-learning-from-scratch-6)
 
 ## ディレクトリ構成
