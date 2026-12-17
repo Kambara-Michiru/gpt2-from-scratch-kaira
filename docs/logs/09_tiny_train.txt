@@ -1,0 +1,29 @@
+============================================================
+09 小さな GPT を少しだけ学習
+============================================================
+学習テキスト: 6,782 文字, 語彙（文字の種類）: 172
+パラメータ数: 821,676
+
+--- 学習前の生成 ---
+class +ーwHu籍末+a/0zらjし:で初サ）)F式m開たらy_rU層元M動編動oら=力期DめvlQズ用ンるW力F Cmcれ初 2+彙）k開D『iUk/"(移c4C テ[は,さ出チyaすド)い用w最移最ス9装実さ装wQあイ2率
+lンンジラ9リ有ルF語l*PLpの次ゼDs出2ジ（-公ウ最*有率共G{[}p3K籍(]最（ズ（ク式末I込率共(ま有55N'ラ。 Q0fP7尾初リ『め用れ大M}かS引ヘ実』キドyr
+step     1  loss 5.111
+step   250  loss 1.194
+step   500  loss 0.456
+step   750  loss 0.345
+step  1000  loss 0.282
+step  1250  loss 0.226
+step  1500  loss 0.198
+学習時間: 223 秒
+最初の損失 5.111（ln V = 5.147） → 最後の損失 0.215
+
+--- 学習後の生成 ---
+class FFN(nn.Module):
+    def __init__(self, x_dim, hidden_dim=None, dropout_rate=0.1):
+        super().__init__()
+        self.n_head = n_head
+        self.head_dim = head_dim
+        E, H, D = embed_dim, 
+
+モデルを保存しました: outputs/tiny_gpt_char.pt
+図を保存しました: docs/figures/tiny_train_loss.png

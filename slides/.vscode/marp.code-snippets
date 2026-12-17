@@ -1,0 +1,124 @@
+{
+  "Marp: Content Gray Slide": {
+    "prefix": "mcontent-gray",
+    "body": [
+      "<!-- class: content-gray show-page -->",
+      "",
+      "## ${1:見出しを入力}",
+      "${2:このスライドで伝えたい内容を1行で説明}"
+    ],
+    "description": "Content gray slide skeleton"
+  },
+  "Marp: Two Columns (HTML)": {
+    "prefix": "mtwo-col",
+    "body": [
+      "<div class=\"two-col\">",
+      "",
+      "<div class=\"col\">",
+      "",
+      "**${1:左側}**",
+      "",
+      "- ${2:ポイントA}",
+      "- ${3:ポイントB}",
+      "",
+      "</div>",
+      "",
+      "<div class=\"col\">",
+      "",
+      "**${4:右側}**",
+      "",
+      "- ${5:ポイントC}",
+      "- ${6:ポイントD}",
+      "",
+      "</div>",
+      "",
+      "</div>"
+    ],
+    "description": "Two-column layout (HTML)"
+  },
+  "Marp: Two Columns (Math-safe Table)": {
+    "prefix": "mtwo-col-math",
+    "body": [
+      "<!-- class: content-gray show-page two-col-math -->",
+      "",
+      "## ${1:2段組み + 数式}",
+      "",
+      "| ${2:左側} | ${3:右側} |",
+      "|:--|:--|",
+      "| ${4:左カラムの内容} | ${5:右カラムの内容} |",
+      "| $$${6:E = mc^2}$$ | $$${7:F = ma}$$ |",
+      "| - ${8:ポイントA}<br>- ${9:ポイントB} | - ${10:ポイントC}<br>- ${11:ポイントD} |"
+    ],
+    "description": "Two-column layout using a Markdown table (math-safe)"
+  },
+  "Marp: Math Block": {
+    "prefix": "mmath-block",
+    "body": [
+      "$$",
+      "${1:E = mc^2}",
+      "$$"
+    ],
+    "description": "KaTeX block math"
+  },
+  "Marp: Inline Math": {
+    "prefix": "mmath-inline",
+    "body": [
+      "$${1:F = ma}$$"
+    ],
+    "description": "KaTeX inline math"
+  },
+  "Marp: Red Text (Span)": {
+    "prefix": "mred",
+    "body": [
+      "<span class=\"red-text\">${1:赤文字の強調テキスト}</span>"
+    ],
+    "description": "Red text span"
+  },
+  "Marp: Blue Text (Span)": {
+    "prefix": "mblue",
+    "body": [
+      "<span class=\"blue-text\">${1:濃い青文字の強調テキスト}</span>"
+    ],
+    "description": "Dark blue text span"
+  },
+  "Marp: Bold Text (Span)": {
+    "prefix": "mbold",
+    "body": [
+      "<span class=\"bold\">${1:太字の強調テキスト}</span>"
+    ],
+    "description": "Bold text span"
+  },
+  "Marp: Center Text (Span)": {
+    "prefix": "mcenter",
+    "body": [
+      "<span class=\"text-center\">${1:中央揃えテキスト}</span>"
+    ],
+    "description": "Centered text span"
+  },
+  "Marp: Right Text (Span)": {
+    "prefix": "mright",
+    "body": [
+      "<span class=\"text-right\">${1:右揃えテキスト}</span>"
+    ],
+    "description": "Right-aligned text span"
+  },
+  "Marp: Underline Text (Span)": {
+    "prefix": "munderline",
+    "body": [
+      "<span class=\"underline\">${1:下線付きテキスト}</span>"
+    ],
+    "description": "Underline text span"
+  },
+  "Marp: Python Code Block": {
+    "prefix": "mcode-py",
+    "body": [
+      "```python",
+      "${1:def greet(name):}",
+      "${2:    return f\"Hello, {name}!\"}",
+      "",
+      "${3:print(greet(\"KaiRA\"))}",
+      "```"
+    ],
+    "description": "Python code block"
+  }
+}
